@@ -1,6 +1,6 @@
 import sys
 import os
-from CustomerChurn.logging.logger import logging
+from CustomerChurnPrediction.logging.logger import logging
 class CustomerChurnException(Exception):
     def __init__(self,error_message,error_details:sys):
         self.error_message = error_message
